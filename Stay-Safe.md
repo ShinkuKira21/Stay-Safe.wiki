@@ -5,7 +5,7 @@ repository splits between two sections:-
 
 -   Application Side
 
--   Web Side
+-   Website Side
 
 The application side contains the database controller, written in Python
 and Android Application, written in Java/C++.\
@@ -16,6 +16,30 @@ portfolio, navigation, milestones, site-map
 
 Navigation
 ==========
+
+Planning - (Unit 1, Unit 2, Unit 3)
+-----------------------------------
+
+Mind-Map Sections:
+
+-   Edward:\
+[Mindmap](https://github.com/ShinkuKira21/Stay-Safe/tree/master/App-Side%20(Edward)/Planning/MindMaps)
+-   Joseph:\
+[Mindmap](#)
+
+Visual Board Sections:
+
+-   Edward:\
+[Vision Board](https://github.com/ShinkuKira21/Stay-Safe/tree/master/App-Side%20(Edward)/Planning/Vision%20Boards)
+-   Joseph:\
+[Vision Board](https://github.com/ShinkuKira21/Stay-Safe/tree/master/Web-Side%20(Joseph)/Planning/Vision%20Board)
+
+Presentation:
+
+-   Edward:\
+[Presentation](#)
+-   Joseph:\
+[Presentation](#)
 
 Development
 -----------
@@ -56,6 +80,7 @@ Further Read
 ============
 
 Take a look at the document listed below, to read the concept ideas,
-development and the potential the <span>Stay Safe</span> project offers.\
+development and the potential the <span>Stay Safe</span> project
+offers.\
 PDF navigation link:\
 [Stay Safe's Portfolio](https://uowtsd-my.sharepoint.com/personal/1801492_student_uwtsd_ac_uk/Documents/HND/Year%202/Changemakers%20-%20Creativity%20and%20Value%20Creation/Portfolio/Portfolio.pdf)
