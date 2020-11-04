@@ -30,13 +30,13 @@ Development Plan
 ----------------
 
 The development plan navigation link is listed below:\
-https://github.com/ShinkuKira21/Stay-Safe/projects/2
+https://github.com/ShinkuKira21/Stay-Safe/projects/1
 
 Discussion Plan
 ---------------
 
 The discussion plan navigation link is listed below:\
-https://github.com/ShinkuKira21/Stay-Safe/projects/1
+https://github.com/ShinkuKira21/Stay-Safe/projects/2
 
 Issues
 ------
