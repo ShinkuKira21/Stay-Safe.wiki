@@ -12,6 +12,7 @@ and Android Application, written in Java/C++.\
 The web-side subdirectory includes the webpages and dynamic images used
 within both the application and website.
 
+**Keywords:**
 portfolio, navigation, milestones, site-map
 
 Navigation
