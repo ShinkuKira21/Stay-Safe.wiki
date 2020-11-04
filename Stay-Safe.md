@@ -57,5 +57,5 @@ Further Read
 
 Take a look at the document listed below, to read the concept ideas,
 development and the potential the <span>Stay Safe</span> project offers.\
-PDF navigation link:
+PDF navigation link:\
 [Stay Safe's Portfolio](https://uowtsd-my.sharepoint.com/personal/1801492_student_uwtsd_ac_uk/Documents/HND/Year%202/Changemakers%20-%20Creativity%20and%20Value%20Creation/Portfolio/Portfolio.pdf)
