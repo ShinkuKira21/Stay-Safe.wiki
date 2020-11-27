@@ -38,7 +38,7 @@ Visual Board Sections:
 Presentation (Unit 2/3):
 
 -   Edward:\
-[Presentation](#)
+[Presentations](https://github.com/ShinkuKira21/Stay-Safe/tree/master/App-Side%20(Edward)/Planning/Presentation)
 -   Joseph:\
 [Presentation](#)
 
