@@ -18,7 +18,7 @@ portfolio, navigation, milestones, site-map
 Navigation
 ==========
 
-Planning - (Unit 1, Unit 2, Unit 3)
+Planning - (Unit 1, Unit 2, Unit 3, Unit 4)
 -----------------------------------
 
 Mind-Map Sections:
@@ -35,7 +35,7 @@ Visual Board Sections:
 -   Joseph:\
 [Vision Board](https://github.com/ShinkuKira21/Stay-Safe/tree/master/Web-Side%20(Joseph)/Planning/Vision%20Board)
 
-Presentation:
+Presentation (Unit 2/3):
 
 -   Edward:\
 [Presentation](#)
