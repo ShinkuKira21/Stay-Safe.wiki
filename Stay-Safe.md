@@ -21,19 +21,12 @@ Navigation
 Planning - (Unit 1, Unit 2, Unit 3, Unit 4)
 -----------------------------------
 
-Mind-Map Sections:
+Mind-Map Sections (Unit 1):
 
 -   Edward:\
 [Mindmap](https://github.com/ShinkuKira21/Stay-Safe/tree/master/App-Side%20(Edward)/Planning/MindMaps)
 -   Joseph:\
 [Mindmap](#)
-
-Visual Board Sections:
-
--   Edward:\
-[Vision Board](https://github.com/ShinkuKira21/Stay-Safe/tree/master/App-Side%20(Edward)/Planning/Vision%20Boards)
--   Joseph:\
-[Vision Board](https://github.com/ShinkuKira21/Stay-Safe/tree/master/Web-Side%20(Joseph)/Planning/Vision%20Board)
 
 Presentation (Unit 2/3):
 
@@ -41,6 +34,13 @@ Presentation (Unit 2/3):
 [Presentations](https://github.com/ShinkuKira21/Stay-Safe/tree/master/App-Side%20(Edward)/Planning/Presentation)
 -   Joseph:\
 [Presentations](#)
+
+Poster (Unit 4):
+
+-   Edward:\
+[Poster](https://github.com/ShinkuKira21/Stay-Safe/tree/master/App-Side%20(Edward)/Planning/Poster)
+-   Joseph:\
+[Poster](#)
 
 Development
 -----------
