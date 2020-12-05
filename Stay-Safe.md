@@ -26,21 +26,21 @@ Mind-Map Sections (Unit 1):
 -   Edward:\
 [Mindmap](https://github.com/ShinkuKira21/Stay-Safe/tree/master/App-Side%20(Edward)/Planning/MindMaps)
 -   Joseph:\
-[Mindmap](#)
+<a href="https://github.com/ShinkuKira21/Stay-Safe/tree/master/Web-Side%20(Joseph)/Planning/Unit%201)%20Mindmaps">Mindmap</a>
 
 Presentation (Unit 2/3):
 
 -   Edward:\
 [Presentations](https://github.com/ShinkuKira21/Stay-Safe/tree/master/App-Side%20(Edward)/Planning/Presentation)
 -   Joseph:\
-[Presentations](#)
-
+<a href="https://github.com/ShinkuKira21/Stay-Safe/tree/master/Web-Side%20(Joseph)/Planning/Unit%202)%20Presentation">Unit 2) Presentation</a>
+<a href="https://github.com/ShinkuKira21/Stay-Safe/tree/master/Web-Side%20(Joseph)/Planning/Unit%203)%20Presentation">Unit 3) Presentation</a>
 Poster (Unit 4):
 
 -   Edward:\
 [Poster](https://github.com/ShinkuKira21/Stay-Safe/tree/master/App-Side%20(Edward)/Planning/Poster)
 -   Joseph:\
-[Poster](#)
+<a href="https://github.com/ShinkuKira21/Stay-Safe/tree/master/Web-Side%20(Joseph)/Planning/Unit%204)%20Poster">Poster</a>
 
 Development
 -----------
