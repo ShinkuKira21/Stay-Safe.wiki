@@ -33,8 +33,9 @@ Presentation (Unit 2/3):
 -   Edward:\
 [Presentations](https://github.com/ShinkuKira21/Stay-Safe/tree/master/App-Side%20(Edward)/Planning/Presentation)
 -   Joseph:\
-<a href="https://github.com/ShinkuKira21/Stay-Safe/tree/master/Web-Side%20(Joseph)/Planning/Unit%202)%20Presentation">Unit 2) Presentation</a>
+<a href="https://github.com/ShinkuKira21/Stay-Safe/tree/master/Web-Side%20(Joseph)/Planning/Unit%202)%20Presentation">Unit 2) Presentation</a><br>
 <a href="https://github.com/ShinkuKira21/Stay-Safe/tree/master/Web-Side%20(Joseph)/Planning/Unit%203)%20Presentation">Unit 3) Presentation</a>
+
 Poster (Unit 4):
 
 -   Edward:\
